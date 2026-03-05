@@ -1,0 +1,310 @@
+{
+  "categories": [
+    {
+      "slug": "batiment",
+      "label": "Bâtiment"
+    },
+    {
+      "slug": "services",
+      "label": "Services"
+    },
+    {
+      "slug": "fabrication",
+      "label": "Fabrication"
+    },
+    {
+      "slug": "alimentation",
+      "label": "Alimentation"
+    }
+  ],
+  "artisans": [
+    {
+      "id": "a001",
+      "name": "Emma Bernard",
+      "company": "Électricité Bernard",
+      "category": "batiment",
+      "speciality": "Électricité",
+      "city": "Saint-Étienne",
+      "rating": 3,
+      "about": "Emma Bernard exerce en électricité à Saint-Étienne. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact1@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a002",
+      "name": "Lucas Martin",
+      "company": "Maçonnerie Martin",
+      "category": "batiment",
+      "speciality": "Maçonnerie",
+      "city": "Grenoble",
+      "rating": 5,
+      "about": "Lucas Martin exerce en maçonnerie à Grenoble. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact2@exemple-artisan.fr",
+      "website": "https://www.maçonnerie-martin.fr"
+    },
+    {
+      "id": "a003",
+      "name": "Inès Martin",
+      "company": "Plomberie Martin",
+      "category": "batiment",
+      "speciality": "Plomberie",
+      "city": "Clermont-Ferrand",
+      "rating": 4,
+      "about": "Inès Martin exerce en plomberie à Clermont-Ferrand. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact3@exemple-artisan.fr",
+      "website": "https://www.plomberie-martin.fr"
+    },
+    {
+      "id": "a004",
+      "name": "Lucas Petit",
+      "company": "Menuiserie Petit",
+      "category": "batiment",
+      "speciality": "Menuiserie",
+      "city": "Clermont-Ferrand",
+      "rating": 3,
+      "about": "Lucas Petit exerce en menuiserie à Clermont-Ferrand. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact4@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a005",
+      "name": "Nicolas Petit",
+      "company": "Maçonnerie Petit",
+      "category": "batiment",
+      "speciality": "Maçonnerie",
+      "city": "Chambéry",
+      "rating": 4,
+      "about": "Nicolas Petit exerce en maçonnerie à Chambéry. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact5@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a006",
+      "name": "Inès Robert",
+      "company": "Menuiserie Robert",
+      "category": "batiment",
+      "speciality": "Menuiserie",
+      "city": "Grenoble",
+      "rating": 4,
+      "about": "Inès Robert exerce en menuiserie à Grenoble. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact6@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a007",
+      "name": "Lucas Durand",
+      "company": "Couture Durand",
+      "category": "services",
+      "speciality": "Couture",
+      "city": "Valence",
+      "rating": 5,
+      "about": "Lucas Durand exerce en couture à Valence. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact7@exemple-artisan.fr",
+      "website": "https://www.couture-durand.fr"
+    },
+    {
+      "id": "a008",
+      "name": "Lucas Petit",
+      "company": "Photographie Petit",
+      "category": "services",
+      "speciality": "Photographie",
+      "city": "Grenoble",
+      "rating": 5,
+      "about": "Lucas Petit exerce en photographie à Grenoble. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact8@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a009",
+      "name": "Lina Thomas",
+      "company": "Photographie Thomas",
+      "category": "services",
+      "speciality": "Photographie",
+      "city": "Valence",
+      "rating": 5,
+      "about": "Lina Thomas exerce en photographie à Valence. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact9@exemple-artisan.fr",
+      "website": "https://www.photographie-thomas.fr"
+    },
+    {
+      "id": "a010",
+      "name": "Lucas Robert",
+      "company": "Réparation vélo Robert",
+      "category": "services",
+      "speciality": "Réparation vélo",
+      "city": "Grenoble",
+      "rating": 4,
+      "about": "Lucas Robert exerce en réparation vélo à Grenoble. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact10@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a011",
+      "name": "Emma Robert",
+      "company": "Photographie Robert",
+      "category": "services",
+      "speciality": "Photographie",
+      "city": "Chambéry",
+      "rating": 5,
+      "about": "Emma Robert exerce en photographie à Chambéry. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact11@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a012",
+      "name": "Emma Moreau",
+      "company": "Couture Moreau",
+      "category": "services",
+      "speciality": "Couture",
+      "city": "Clermont-Ferrand",
+      "rating": 4,
+      "about": "Emma Moreau exerce en couture à Clermont-Ferrand. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact12@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a013",
+      "name": "Lucas Martin",
+      "company": "Céramique Martin",
+      "category": "fabrication",
+      "speciality": "Céramique",
+      "city": "Saint-Étienne",
+      "rating": 4,
+      "about": "Lucas Martin exerce en céramique à Saint-Étienne. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact13@exemple-artisan.fr",
+      "website": "https://www.céramique-martin.fr"
+    },
+    {
+      "id": "a014",
+      "name": "Hugo Richard",
+      "company": "Céramique Richard",
+      "category": "fabrication",
+      "speciality": "Céramique",
+      "city": "Valence",
+      "rating": 3,
+      "about": "Hugo Richard exerce en céramique à Valence. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact14@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a015",
+      "name": "Emma Bernard",
+      "company": "Céramique Bernard",
+      "category": "fabrication",
+      "speciality": "Céramique",
+      "city": "Clermont-Ferrand",
+      "rating": 3,
+      "about": "Emma Bernard exerce en céramique à Clermont-Ferrand. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact15@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a016",
+      "name": "Sofia Petit",
+      "company": "Céramique Petit",
+      "category": "fabrication",
+      "speciality": "Céramique",
+      "city": "Lyon",
+      "rating": 5,
+      "about": "Sofia Petit exerce en céramique à Lyon. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact16@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a017",
+      "name": "Inès Bernard",
+      "company": "Ébénisterie Bernard",
+      "category": "fabrication",
+      "speciality": "Ébénisterie",
+      "city": "Lyon",
+      "rating": 3,
+      "about": "Inès Bernard exerce en ébénisterie à Lyon. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact17@exemple-artisan.fr",
+      "website": "https://www.ébénisterie-bernard.fr"
+    },
+    {
+      "id": "a018",
+      "name": "Camille Bernard",
+      "company": "Imprimerie Bernard",
+      "category": "fabrication",
+      "speciality": "Imprimerie",
+      "city": "Grenoble",
+      "rating": 5,
+      "about": "Camille Bernard exerce en imprimerie à Grenoble. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact18@exemple-artisan.fr",
+      "website": "https://www.imprimerie-bernard.fr"
+    },
+    {
+      "id": "a019",
+      "name": "Hugo Martin",
+      "company": "Chocolaterie Martin",
+      "category": "alimentation",
+      "speciality": "Chocolaterie",
+      "city": "Chambéry",
+      "rating": 3,
+      "about": "Hugo Martin exerce en chocolaterie à Chambéry. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact19@exemple-artisan.fr",
+      "website": "https://www.chocolaterie-martin.fr"
+    },
+    {
+      "id": "a020",
+      "name": "Yanis Laurent",
+      "company": "Boulangerie Laurent",
+      "category": "alimentation",
+      "speciality": "Boulangerie",
+      "city": "Grenoble",
+      "rating": 4,
+      "about": "Yanis Laurent exerce en boulangerie à Grenoble. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact20@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a021",
+      "name": "Nicolas Martin",
+      "company": "Chocolaterie Martin",
+      "category": "alimentation",
+      "speciality": "Chocolaterie",
+      "city": "Clermont-Ferrand",
+      "rating": 5,
+      "about": "Nicolas Martin exerce en chocolaterie à Clermont-Ferrand. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact21@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a022",
+      "name": "Lucas Bernard",
+      "company": "Traiteur Bernard",
+      "category": "alimentation",
+      "speciality": "Traiteur",
+      "city": "Clermont-Ferrand",
+      "rating": 4,
+      "about": "Lucas Bernard exerce en traiteur à Clermont-Ferrand. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact22@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a023",
+      "name": "Hugo Robert",
+      "company": "Traiteur Robert",
+      "category": "alimentation",
+      "speciality": "Traiteur",
+      "city": "Valence",
+      "rating": 5,
+      "about": "Hugo Robert exerce en traiteur à Valence. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact23@exemple-artisan.fr",
+      "website": null
+    },
+    {
+      "id": "a024",
+      "name": "Inès Martin",
+      "company": "Chocolaterie Martin",
+      "category": "alimentation",
+      "speciality": "Chocolaterie",
+      "city": "Grenoble",
+      "rating": 4,
+      "about": "Inès Martin exerce en chocolaterie à Grenoble. Travail soigné, devis gratuit et interventions rapides sur la région.",
+      "email": "contact24@exemple-artisan.fr",
+      "website": "https://www.chocolaterie-martin.fr"
+    }
+  ]
+}

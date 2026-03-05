@@ -1,0 +1,67 @@
+// Bootstrap via Sass so we use BOTH Bootstrap + Sass as required.
+@import "bootstrap/scss/functions";
+@import "./variables";
+@import "bootstrap/scss/bootstrap";
+
+// Site styles
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}
+
+.site-header {
+  background: #fff;
+}
+
+.brand-title {
+  font-weight: 700;
+  color: var(--c-primary-dark);
+}
+.brand-subtitle {
+  font-size: 0.85rem;
+  color: var(--c-text);
+  opacity: 0.8;
+}
+
+.hero {
+  background: linear-gradient(135deg, #ffffff 0%, var(--c-bg) 100%);
+  border: 1px solid rgba(0,0,0,0.08);
+}
+
+.steps {
+  padding-left: 1.1rem;
+  li { margin-bottom: .5rem; }
+}
+
+.rating {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: #fff;
+  color: var(--c-primary-dark);
+  padding: .5rem .75rem;
+  z-index: 9999;
+  border-radius: .5rem;
+  border: 1px solid rgba(0,0,0,.15);
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.site-footer {
+  background: #fff;
+}
+
+.site-footer a {
+  color: var(--c-primary-dark);
+  text-decoration: none;
+}
+.site-footer a:hover,
+.site-footer a:focus {
+  text-decoration: underline;
+}

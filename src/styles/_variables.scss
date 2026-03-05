@@ -1,0 +1,18 @@
+:root {
+  --c-bg: #f1f8fc;
+  --c-primary: #0074c7;
+  --c-primary-dark: #00497c;
+  --c-text: #384050;
+  --c-accent-danger: #cd2c2e;
+  --c-accent-success: #82b864;
+}
+
+// Bootstrap theme overrides
+$primary: #0074c7;
+$secondary: #00497c;
+$success: #82b864;
+$danger: #cd2c2e;
+
+$body-color: #384050;
+$body-bg: #f1f8fc;
+$link-color: $secondary;
